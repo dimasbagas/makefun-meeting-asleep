@@ -1,9 +1,11 @@
-# Deep Listening
+# The Funniest One-Line Excuse: Asleep in the Meeting
 
-Entry for the make.fun bounty [u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220](https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220).
+![Bounty](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220.svg)
+![Rank](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/dimasbagas/makefun-meeting-asleep/rank.svg)
+![Reward](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/dimasbagas/makefun-meeting-asleep/reward.svg)
 
-![bounty](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220.svg)
-![rank](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/dimasbagas/makefun-meeting-asleep/rank.svg)
-![reward](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/dimasbagas/makefun-meeting-asleep/reward.svg)
+Bounty: https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220
 
-Run: `python3 main.py` writes the entry to `/output/entry.txt`.
+Not asleep — just buffering the Q3 forecast in power-saving mode.
+
+Run `python3 main.py` — it writes the entry text to `/output/entry.txt`.
